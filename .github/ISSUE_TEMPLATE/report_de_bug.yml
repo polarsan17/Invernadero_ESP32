@@ -1,0 +1,34 @@
+name: Report de Bug
+description: Informa d'un error per ajudar-nos a millorar.
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gràcies per informar de l'error! Si us plau, omple la informació següent.
+  - type: textarea
+    id: descripcio
+    attributes:
+      label: Descripció de l'error
+      description: Explica clarament què està passant.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos per reproduir-lo
+      description: Llista els passos per tornar a veure l'error.
+      placeholder: |
+        1. Connectar l'ESP32
+        2. Obrir l'app Blynk
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: comportament
+    attributes:
+      label: Comportament esperat
+      description: Què hauria de passar realment?
+    validations:
+      required: true

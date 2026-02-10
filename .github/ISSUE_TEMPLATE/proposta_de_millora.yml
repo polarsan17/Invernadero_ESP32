@@ -1,0 +1,23 @@
+name: Proposta de Millora
+description: Suggerix una nova idea o funcionalitat.
+title: "[IDEA] "
+labels: ["millora"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tens una idea per a l'hivernacle? Som-hi!
+  - type: textarea
+    id: idea
+    attributes:
+      label: Quina és la teva proposta?
+      description: Descriu la millora o la funcionalitat nova.
+    validations:
+      required: true
+  - type: textarea
+    id: benefici
+    attributes:
+      label: Per què és útil?
+      description: Explica com aquesta millora ajudaria al projecte.
+    validations:
+      required: false
